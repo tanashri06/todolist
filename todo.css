@@ -1,0 +1,102 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.container {
+    width: 420px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.todoapp {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputfield {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#inputfield:focus {
+    border-color: #2575fc;
+}
+
+#addbtn {
+    background: #2575fc;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#addbtn:hover {
+    background: #1a5ed8;
+}
+
+#listcontainer {
+    list-style: none;
+}
+
+#listcontainer li {
+    background: #f5f7fa;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+#listcontainer li:hover {
+    background: #e8eefc;
+}
+
+#listcontainer li.checked {
+    text-decoration: line-through;
+    color: gray;
+    background: #dfe6e9;
+}
+
+#listcontainer li span {
+    color: red;
+    font-size: 22px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#listcontainer li span:hover {
+    color: darkred;
+}
